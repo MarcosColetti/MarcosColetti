@@ -1,16 +1,18 @@
-## Hi there 👋
+# Marcos Coletti
 
-<!--
-**MarcosColetti/MarcosColetti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a biomedical engineer with a background in neuroscience. My work spans scientific software, data engineering and applied AI.
 
-Here are some ideas to get you started:
+<p>
+  <img src="./assets/python.svg" alt="Python" width="91" height="35">
+  <img src="./assets/scikitlearn.svg" alt="scikit-learn" width="116" height="35">
+  <img src="./assets/openai.svg" alt="OpenAI API" width="119" height="35">
+  <img src="./assets/langgraph.svg" alt="LangGraph" width="119" height="35">
+  <img src="./assets/fastapi.svg" alt="FastAPI" width="93" height="35">
+  <br>
+  <img src="./assets/postgresql.svg" alt="PostgreSQL" width="125" height="35">
+  <img src="./assets/typescript.svg" alt="TypeScript" width="114" height="35">
+  <img src="./assets/react.svg" alt="React" width="83" height="35">
+  <img src="./assets/docker.svg" alt="Docker" width="93" height="35">
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://marcoscoletti.xyz/) · [LinkedIn](https://www.linkedin.com/in/marcos-coletti/) · [Email](mailto:coletti.marcos@gmail.com)
